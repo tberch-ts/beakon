@@ -42,6 +42,8 @@ primary_region = 'ams'
   auto_start_machines = false
   min_machines_running = 1
 
+# Two shared CPUs: on one, Kuma sat at its CPU baseline and was throttled around
+# the clock, which can delay checks.
 [[vm]]
-  size = 'shared-cpu-1x'
+  size = 'shared-cpu-2x'
   memory = '512mb'
